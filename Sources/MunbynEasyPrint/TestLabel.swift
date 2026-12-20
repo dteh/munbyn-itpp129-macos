@@ -1,3 +1,4 @@
+// Modified by dteh on 2026-12-20 for ITPP129 Print, based on Munbyn Easy Print by Austin Blade (GPL-2.0-or-later).
 import AppKit
 import CoreImage
 import PrintCore

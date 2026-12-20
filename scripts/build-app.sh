@@ -1,4 +1,5 @@
 #!/bin/zsh
+# Modified by dteh on 2026-12-20 for ITPP129 Print, based on Munbyn Easy Print by Austin Blade (GPL-2.0-or-later).
 # Builds "build/ITPP129 Print.app". Pass --install to copy it to
 # ~/Applications and launch it (launch-at-login needs a stable location).
 set -euo pipefail
@@ -20,6 +21,8 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$("${BUILD[@]}" --show-bin-path)/MunbynEasyPrint" "$APP/Contents/MacOS/"
 cp Resources/Info.plist "$APP/Contents/"
 cp Resources/AppIcon.icns "$APP/Contents/Resources/"
+# Strip local source paths from the packaged executable before signing.
+strip -S "$APP/Contents/MacOS/MunbynEasyPrint"
 codesign --force --sign "${SIGN_IDENTITY:--}" --timestamp=none "$APP"
 codesign --verify --strict "$APP"
 echo "Built $APP"

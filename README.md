@@ -1,5 +1,7 @@
 # ITPP129 Print for macOS
 
+Independent adaptation of [Munbyn Easy Print](https://github.com/austinblade/munbyn-easy-print) by Austin Blade. Modified by dteh on 20 December 2026. This project is unaffiliated with MUNBYN.
+
 Print from the standard macOS print dialog to a Bluetooth MUNBYN ITPP129. The menu bar app runs a local IPP printer and sends TSPL II over Core Bluetooth. It needs neither a USB cable nor pairing in System Settings. It requires macOS 14 or later.
 
 ## Everyday printing

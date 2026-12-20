@@ -1,3 +1,4 @@
+// Modified by dteh on 2026-12-20 for ITPP129 Print, based on Munbyn Easy Print by Austin Blade (GPL-2.0-or-later).
 import Foundation
 
 /// Registers the virtual printer with the system CUPS daemon.
